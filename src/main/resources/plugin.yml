@@ -1,0 +1,8 @@
+name: SpawnCommandPlugin
+version: 1.0.1
+main: com.mc1510ty.SpawnCommandPlugin.Main
+api-version: 1.21
+commands:
+  spawn:
+    description: 初期スポーンにテレポートします
+    usage: /spawn
